@@ -709,6 +709,15 @@ body {
     color: #7c3f3e;
 }
 
+.parrafo--album .contenedor__button {
+    display: inline-block;
+    max-width: 100%;
+    padding: .8em 1.5em;
+    line-height: 1.2;
+    margin-bottom: 0;
+    box-sizing: border-box;
+}
+
 .album__insta {
     display: flex;
     align-items: center;
